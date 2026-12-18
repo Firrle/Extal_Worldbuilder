@@ -60,6 +60,26 @@ Place markers, connect locations to topics and events, and use built-in measurem
 
 ![Map Roads, Borders, and Terrain Measuring](docs/github/map_terrain_border.png)
 
+## Android
+
+Extal also runs on Android phones and tablets, as an early test version. It keeps the five core tabs (`Draft`, `World`, `Characters`, `Timeline` and `Maps`) and leaves out the desktop extras such as the AI tools, file scanning, text to speech and most of the search tools. It opens the same vault files as the desktop app.
+
+<p>
+  <img src="docs/github/android/draft-editor.png" alt="Draft on Android" width="32%">
+  <img src="docs/github/android/world-topic.png" alt="World on Android" width="32%">
+  <img src="docs/github/android/maps-measure.png" alt="Maps on Android" width="32%">
+</p>
+
+More pictures and how the phone layout works: [Extal World Builder for Android](docs/github/android.md).
+
+## Download
+
+Builds are attached to each [release](https://github.com/Firrle/Extal_Worldbuilder/releases):
+
+- Linux: the `.AppImage`
+- Windows: the `.zip`
+- Android: the `.apk` (early test version; keep a copy of your vault while you try it)
+
 ## Why It Feels Different
 
 - The writing side and worldbuilding side live in the same app instead of being split across separate tools.
